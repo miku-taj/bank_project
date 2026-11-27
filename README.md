@@ -61,3 +61,9 @@
 | **CatBoost (после RFE)**| **0.8279** | **0.8021** | **0.7951** |
 
 **Вывод:** Модель **CatBoost** после удаления неинформативных признаков (Catboost Cut) показала наилучшее качество на тестовой выборке (**ROC AUC = 0.795**) и наименьшую склонность к переобучению среди сложных моделей.
+
+
+## Датасет
+
+S. Moro, P. Cortez, and P. Rita. *A Data-Driven Approach to Predict the Success of Bank Telemarketing.* Decision Support Systems, In press, 2014.  
+[PDF](http://dx.doi.org/10.1016/j.dss.2014.03.001) | [BibTeX](http://www3.dsi.uminho.pt/pcortez/bib/2014-dss.txt)
